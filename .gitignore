@@ -50,3 +50,16 @@ google-services.json
 # Android Profiling
 *.hprof
 >>>>>>> 6d00b37965b084e28f5adfdd8d4a2cc820d584c7
+.gradle/
+build/
+*.iml
+local.properties
+.idea/
+captures/
+.cxx/
+*.apk
+.DS_Store
+.claude/
+.cursor/
+CLAUDE.md
+AGENTS.md
